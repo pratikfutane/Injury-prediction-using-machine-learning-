@@ -1,18 +1,20 @@
-Injury Prediction Using Machine Learning
+# **<ins>Injury Prediction Using Machine Learning</ins>**
 
 An academic machine learning and web-based analytics project focused on exploring workload, performance metrics, and injury records to support injury risk analysis, data visualization, and predictive modeling.
 
-Overview
+## **<ins>Overview</ins>**
+
 This project combines dataset preprocessing, exploratory data analysis, machine learning workflows, and a web interface to inspect workload and injury data:
 
-Workload & Injury Analysis: Examines game workload (game_workload.csv), player/subject metrics (metrics.csv), historical injury records (injuries.csv), and integrated datasets (mergedData.csv).
+* **Workload & Injury Analysis:** Examines game workload (`game_workload.csv`), player/subject metrics (`metrics.csv`), historical injury records (`injuries.csv`), and integrated datasets (`mergedData.csv`).
+* **ML & Data Pipeline:** Organizes preprocessing, modeling/execution, and visualization across dedicated Python modules (`datapreprocessing.py`, `main.py`, `spin.py`, `spinmlviz.py`).
+* **Interactive Web Views:** Uses HTML templates (`templates/`) paired with static assets (`static/`) for dashboards, dataset exploration, statistical summaries, preprocessing steps, and ML results (**classification**, **clustering**, and **comparative analysis**).
 
-ML & Data Pipeline: Organizes preprocessing, modeling/execution, and visualization across dedicated Python modules (datapreprocessing.py, main.py, spin.py, spinmlviz.py).
+---
 
-Interactive Web Views: Uses HTML templates (templates/) paired with static assets (static/) for dashboards, dataset exploration, statistical summaries, preprocessing steps, and ML results (classification, clustering, and comparative analysis).
+## **<ins>Project Structure</ins>**
 
-Project Structure
-Plaintext
+```text
 Injury-prediction-using-machine-learning/
 ├── datasets/
 │   ├── game_workload.csv
@@ -100,7 +102,7 @@ Installation & Running
 Clone the repository:
 
 Bash
-git clone https://github.com/pratikfutane/Injury-prediction-using-machine-learning.git
+git clone [https://github.com/pratikfutane/Injury-prediction-using-machine-learning.git](https://github.com/pratikfutane/Injury-prediction-using-machine-learning.git)
 cd Injury-prediction-using-machine-learning
 Install dependencies:
 
